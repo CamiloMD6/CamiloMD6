@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Camilo 👋
 
-<!--
-**CamiloMD6/CamiloMD6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[ELECTRICAL ENGINEERING] [Clemson University Student / engineer] who likes building robots and stuff.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Setting up my engineering portfolio
+- Practicing data structures and algorithms
+- Planning my first hardware and software project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+I know python, working on the rest!
+
+## Looking for
+An internship that can help me advance to the next level of engineering!
+
+## Contact
+Camilospam2@gmail.com (yes i know it says spam i made it when i was really young but i check frequently)
